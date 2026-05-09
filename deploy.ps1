@@ -112,6 +112,15 @@ $buildArgs = @(
   "--build-arg", "NEXT_PUBLIC_API_DOMAIN=$($envMap.NEXT_PUBLIC_API_DOMAIN)",
   "--build-arg", "NEXT_PUBLIC_GOOGLE_GEOCODING_API_KEY=$($envMap.NEXT_PUBLIC_GOOGLE_GEOCODING_API_KEY)",
   "--build-arg", "NEXT_PUBLIC_MAPBOX_TOKEN=$($envMap.NEXT_PUBLIC_MAPBOX_TOKEN)",
+  "--build-arg", "MONGODB_URI=$($envMap.MONGODB_URI)",
+  "--build-arg", "GOOGLE_CLIENT_ID=$($envMap.GOOGLE_CLIENT_ID)",
+  "--build-arg", "GOOGLE_CLIENT_SECRET=$($envMap.GOOGLE_CLIENT_SECRET)",
+  "--build-arg", "NEXTAUTH_URL=$($envMap.NEXTAUTH_URL)",
+  "--build-arg", "NEXTAUTH_URL_INTERNAL=$($envMap.NEXTAUTH_URL_INTERNAL)",
+  "--build-arg", "NEXTAUTH_SECRET=$($envMap.NEXTAUTH_SECRET)",
+  "--build-arg", "CLOUDINARY_CLOUD_NAME=$($envMap.CLOUDINARY_CLOUD_NAME)",
+  "--build-arg", "CLOUDINARY_API_KEY=$($envMap.CLOUDINARY_API_KEY)",
+  "--build-arg", "CLOUDINARY_API_SECRET=$($envMap.CLOUDINARY_API_SECRET)",
   "."
 )
 
