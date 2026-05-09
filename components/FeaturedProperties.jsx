@@ -1,10 +1,8 @@
-import { fetchProperties } from '@/utils/requests';
+import { getFeaturedProperties } from '@/utils/propertyQueries';
 import FeaturedPropertyCard from './FeaturedPropertyCard';
 
 const FeaturedProperties = async () => {
-  const properties = await fetchProperties({
-    showFeatured: true,
-  });
+  const properties = await getFeaturedProperties();
 
   return (
     properties.length > 0 && (

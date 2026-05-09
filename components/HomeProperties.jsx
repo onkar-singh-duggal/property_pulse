@@ -1,13 +1,9 @@
 import Link from 'next/link';
 import PropertyCard from '@/components/PropertyCard';
-import { fetchProperties } from '@/utils/requests';
+import { getRecentProperties } from '@/utils/propertyQueries';
 
 const HomeProperties = async () => {
-  const data = await fetchProperties();
-
-  const recentProperties = data?.properties
-    .sort(() => Math.random() - Math.random())
-    .slice(0, 3);
+  const recentProperties = await getRecentProperties();
 
   return (
     <>
